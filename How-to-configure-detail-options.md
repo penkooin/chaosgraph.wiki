@@ -3,7 +3,8 @@ The chart options provide various visual effects and functionalities that a way 
 By following below, you able to how detailed options interact with visual chart area whereby you can understand the option mechanism.
 
 ## Chart options  
-* Setting y axis limit value - resized chart by this value to set proper size
+* Setting y axis limit value - resized chart by this value to set proper size  
+
 ```
 public AbstractGraph graph;  
 graph = new AreaGraph(graphElements, 800, 600);
@@ -12,6 +13,7 @@ graph = new AreaGraph(graphElements, 800, 600);
 graph.setLimit(300);
 //set char y axis limit value to 1000.
 graph.setLimit(1000);
+
 ```
 <figure>
 <img src="https://github.com/9ins/chaosgraph/blob/master/pic/area_limit_300.png" width="350" height="280">
@@ -21,7 +23,9 @@ graph.setLimit(1000);
 <img src="https://github.com/9ins/chaosgraph/blob/master/pic/area_limit_1000.png" width="350" height="280">
 <figurecaption>Setting to 1000</figurecaption>
 </figure>
+
 * To set grid style, color, thickness
+
 ```
 public AbstractGraph graph;  
 graph = new LineGraph(graphElements, 800, 600);
@@ -31,6 +35,7 @@ graph.setGridSize(2);
 graph.setGridYColor(Color.gray);
 graph.setGridStyle(GRID.DOT);
 ```
+
 <figure>
 <img src="https://github.com/9ins/chaosgraph/blob/master/pic/line_grid_true.png" width="350" height="280">
 <figurecaption>Line grid</figurecaption>
@@ -44,12 +49,7 @@ graph.setGridStyle(GRID.DOT);
 <figurecaption>Dot line style grid with 2 pixel thickness</figurecaption>
 </figure>
 
-
-//set chart y axis limit value to 500. default value is maximum of y axis values of elements.
-graph.setLimit(300);
-//set char y axis limit value to 1000.
-graph.setLimit(1000);
-```
+<br><br>
 
 ## Visual options  
 * chart attributes  
