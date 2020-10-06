@@ -3,16 +3,38 @@ The chart options provide various visual effects and functionalities that a way 
 By following below, you able to how detailed options interact with visual chart area whereby you can understand the option mechanism.
 
 ## Chart options  
-* Setting y axis limit value - chart resize by this value to 
+* Setting y axis limit value - resized chart by this value to set proper size
+```
+public AbstractGraph graph;  
+graph = new AreaGraph(graphElements, 800, 600);
+
+//set chart y axis limit value to 500. default value is maximum of y axis values of elements.
+graph.setLimit(300);
+//set char y axis limit value to 1000.
+graph.setLimit(1000);
+```
+<figure>
+<img src="https://github.com/9ins/chaosgraph/blob/master/pic/area_limit_300.png" width="350" height="280">
+<figurecaption>Setting to 300</figurecaption>
+</figure>
+<figure>
+<img src="https://github.com/9ins/chaosgraph/blob/master/pic/area_limit_1000.png" width="350" height="280">
+<figurecaption>Setting to 1000</figurecaption>
+</figure>
+* 
 
 ## Visual options  
 * chart attributes  
 ```
 public AbstractGraph graph;  
 graph = new BarGraph(graphElements, 800, 600);  
-  
-//set chart background color  
+
+//set chart background white(default)
+graph.setGraphBgColor(Color.white);
+//set chart background black
 graph.setGraphBgColor(Color.black);  
+//set chart background yellow
+graph.setGraphBgColor(Color.yellow);
 ```
 
 <figure>
