@@ -11,6 +11,6 @@ graph = new BarGraph(graphElements, 800, 600);
 //set chart background color  
 graph.setGraphBgColor(Color.black);  
 ```
-
+<img src="https://github.com/9ins/chaosgraph/blob/master/pic/BAR.png" width="250" height="200">
 
 ## Visual options
