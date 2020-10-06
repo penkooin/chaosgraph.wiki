@@ -1,3 +1,16 @@
+## Introduction
+The chart options provide various visual effects and functionalities that a way of excellent expression be presented to users.
+By following below, you able to how detailed options interact with visual chart area whereby you can understand the option mechanism.
+
 ## Chart options
+* chart attributes  
+
+`public AbstractGraph graph;  
+`graph = new BarGraph(graphElements, 800, 600);  
+`  
+`//set chart background color  
+`graph.setGraphBgColor(Color.black);  
+`
+
 
 ## Visual options
