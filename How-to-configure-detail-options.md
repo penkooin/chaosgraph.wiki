@@ -15,11 +15,11 @@ graph.setInterPolateScale(9);
 ```
 <figure>
 <img src="https://github.com/9ins/chaosgraph/blob/master/pic/line_interpolate.PNG" width="350" height="280">
-<figurecaption>Interpolation Line chart</figurecaption>
+<figurecaption>Interpolation Line</figurecaption>
 </figure>  
 <figure>
 <img src="https://github.com/9ins/chaosgraph/blob/master/pic/area_interpolate.png" width="350" height="280">
-<figurecaption>Interpolation Area chart</figurecaption>
+<figurecaption>Interpolation Area</figurecaption>
 </figure>  
 
 * Setting y axis limit value - resized chart by this value to set proper size  
