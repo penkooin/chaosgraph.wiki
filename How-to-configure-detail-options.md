@@ -7,14 +7,20 @@ By following below, you able to how detailed options interact with visual chart 
 ```
 public AbstractGraph graph;  
 graph = new LineGraph(graphElements, 800, 600);
-//Set to interpolate line style to Line chart
+//Set to interpolate line style to Line chart. As if you using this option, It's will be applied.
 graph.setInterpolateType(INTERPOLATE.SPLINE);
+
+//Set the interpolation precision to 9 times. To able to express smooth curve.
+graph.setInterPolateScale(9);
 ```
 <figure>
 <img src="https://github.com/9ins/chaosgraph/blob/master/pic/line_interpolate.PNG" width="350" height="280">
 <figurecaption>Setting to 300</figurecaption>
-</figure>
-
+</figure>  
+<figure>
+<img src="https://github.com/9ins/chaosgraph/blob/master/pic/line_interpolate1.PNG" width="350" height="280">
+<figurecaption>Setting to 300</figurecaption>
+</figure>  
 
 * Setting y axis limit value - resized chart by this value to set proper size  
 
