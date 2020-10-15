@@ -5,8 +5,7 @@ By following below, you able to how detailed options interact with visual chart 
 ## Chart options  
 * Setting interpolation option with Line and Area charts.
 ```
-public AbstractGraph graph;  
-graph = new LineGraph(graphElements, 800, 600);
+public AbstractGraph graph = new LineGraph(graphElements, 800, 600);
 
 //Set to interpolate line style to Line chart. As if you using this option, It's will be applied.
 graph.setInterpolateType(INTERPOLATE.SPLINE);
@@ -26,8 +25,7 @@ graph.setInterPolateScale(9);
 * Setting y axis limit value - resized chart by this value to set proper size  
 
 ```
-public AbstractGraph graph;  
-graph = new AreaGraph(graphElements, 800, 600);
+public AbstractGraph graph = new AreaGraph(graphElements, 800, 600);
 
 //set chart y axis limit value to 500. default value is maximum of y axis values of elements.
 graph.setLimit(300);
@@ -47,8 +45,7 @@ graph.setLimit(1000);
 * To set grid style, color, thickness
 
 ```
-public AbstractGraph graph;  
-graph = new LineGraph(graphElements, 800, 600);
+public AbstractGraph graph = new LineGraph(graphElements, 800, 600);
 //graph.setShowGridX(false);
 //graph.setShowGridY(false);
 graph.setGridSize(2);
@@ -74,8 +71,7 @@ graph.setGridStyle(GRID.DOT);
 ## Visual options  
 * chart attributes  
 ```
-public AbstractGraph graph;  
-graph = new BarGraph(graphElements, 800, 600);  
+public AbstractGraph graph = new BarGraph(graphElements, 800, 600);  
 
 //set chart background white(default)
 graph.setGraphBgColor(Color.white);
