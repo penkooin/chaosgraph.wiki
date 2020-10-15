@@ -15,7 +15,7 @@ graph.setInterPolateScale(9);
 ```
 <figure>
 <img src="https://github.com/9ins/chaosgraph/blob/master/pic/line_interpolate.PNG" width="350" height="280">
-<figurecaption>Interpolation Line</figurecaption>
+<br><figurecaption>Interpolation Line</figurecaption>
 </figure>  
 <figure>
 <img src="https://github.com/9ins/chaosgraph/blob/master/pic/area_interpolate.png" width="350" height="280">
