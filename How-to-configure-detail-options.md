@@ -3,6 +3,19 @@ The chart options provide various visual effects and functionalities that a way 
 By following below, you able to how detailed options interact with visual chart area whereby you can understand the option mechanism.
 
 ## Chart options  
+* Setting interpolation option with Line and Area charts.
+```
+public AbstractGraph graph;  
+graph = new LineGraph(graphElements, 800, 600);
+//Set to interpolate line style to Line chart
+graph.setInterpolateType(INTERPOLATE.SPLINE);
+```
+<figure>
+<img src="https://github.com/9ins/chaosgraph/blob/master/pic/line_interpolate.PNG" width="350" height="280">
+<figurecaption>Setting to 300</figurecaption>
+</figure>
+
+
 * Setting y axis limit value - resized chart by this value to set proper size  
 
 ```
