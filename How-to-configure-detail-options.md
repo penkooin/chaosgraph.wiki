@@ -7,10 +7,11 @@ By following below, you able to how detailed options interact with visual chart 
 ```
 public AbstractGraph graph;  
 graph = new LineGraph(graphElements, 800, 600);
+
 //Set to interpolate line style to Line chart. As if you using this option, It's will be applied.
 graph.setInterpolateType(INTERPOLATE.SPLINE);
 
-//Set the interpolation precision to 9 times. To able to express smooth curve.
+//Set the interpolation precision to 9 times. More precision value to get more smooth curve.
 graph.setInterPolateScale(9);
 ```
 <figure>
