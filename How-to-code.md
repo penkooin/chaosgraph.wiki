@@ -38,7 +38,7 @@
 ```
 	double[] values = {1024d*1024d*45d, 1024d*1024d*55d, 1024d*1024d*3d, 1024d*1024d*66d, 1024d*1024d*33d, 1024d*1024d*6d, 1024d*1024d*9d, 1024d*1024d*600d, 1024d*1024d* 500d, 1024d*1024d*980d, 1024d*1024d*103d, 1024d*1024d*666d}  
 	GraphElement ge = new GraphElement("Kafka", Color.GRAY, values);  
-	graphElements.add(ge);  
+	graphElements.addElement(ge);  
     .... (could be added more elements)  
 ```
 
